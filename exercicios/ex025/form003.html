@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <h1>Teste de formulario</h1>
+    <form action="cadastro.php" method="get" autocomplete="on">
+
+    <p>
+        <label for="iNome">Nome:</label>
+        <input type="text" name="nome" id="Inome" required maxlength="30" placeholder="Nome Completo" autocomplete="name">
+    </p>
+
+    <p>
+        <label for="Inmedia">Media:</label>
+        <input type="number" name="media" id="Inmedia" min="0" max="10" step="0.1" placeholder="0 a 10" required> <!-- min="0" max="10" Só funciona em numericos/ step="0.1": Permite casas decimais-->
+    </p>
+
+    <p>
+        <label for="Imes">Período Letivo:</label>
+        <input type="month" name="mes" id="Imes" value="2020-07">
+    </p>
+
+    <p>
+        <label for="Idia">Dia da Prova</label>
+        <input type="date" name="dia" id="Idia" value="2020-07-14">
+    </p>
+
+    <p>
+        <label for="Ihora">Hora da Prova:</label>
+        <input type="time" name="hora" id="Ihora">
+    </p>
+
+    <p>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Limpar">
+    </p>
+
+    </form>
+
+    
+</body>
+</html>
