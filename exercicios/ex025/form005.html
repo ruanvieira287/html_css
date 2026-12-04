@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+
+    <h1>Exemplos de Formularios</h1>
+
+    <form action="" method="get" autocomplete="on">
+        <fieldset>
+            <legend>Sexo</legend>
+
+            <input type="radio" name="sexo" id="Isexfem" value=F checked> <label for="Isexfem" >Feminino</label> <br>
+            <input type="radio" name="sexo" id="Isexmas" value="M" > <label for="Isexmas" >Masculino</label>
+        </fieldset>
+
+        <!--Dentro do radio não podemos colocar checked em mais de um/ Toda botão de radio que fazem partes do mesmo grupo tem que ter o mesmo name: no caso desse exemplo é sexo e o ID tem que ser diferente para que o label funcione/ Value: Define o valor que será enviado quando uma opção for selecionada-->
+
+
+        <fieldset>
+            <legend>Esportes Favoritos</legend>
+            <input type="checkbox" name="esfut" id="Iesfut" required autocomplete="esportes"> <label for="Iesfut">Fotebol</label> <br>
+            <input type="checkbox" name="esfut" id="Iesnat" required autocomplete="esportes"><label for="Iesnat">Natação</label> <br>
+            <input type="checkbox" name="esfut" id="Iesbas" required autocomplete="esportes"><label for="Iesbas">Basquete</label> <br>
+            <input type="checkbox" name="esfut" id="Ieste" required autocomplete="esportes"><label for="Ieste">Tênis</label> <br>
+            <input type="checkbox" name="esfut" id="Iesvo" required autocomplete="esportes"><label for="Iesvo">Volei</label> 
+        </fieldset>
+
+        <p>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Limpar">
+        </p>
+
+    </form>
+    
+</body>
+</html>
