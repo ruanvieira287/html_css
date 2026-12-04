@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <h1>Exemplo de formulario</h1>
+    <form action="cadastro.php" method="get" autocomplete="on">
+
+        <fieldset>
+            <legend>Dados Pessoais</legend>----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+            <p>
+            <label for="Iemail">Email</label>
+            <input type="email" name="email" id="Iemail" required autocomplete="email">
+                </p>
+            
+                <p>
+            <label for="Ifone">Telefone</label>
+            <input type="tel" name="fone" id="Ifone" required autocomplete="tel" pattern="^\(\d{2}\)\d{4,5}-\d{4}$" placeholder="(xx)xxxx-xxxx">
+            <!--Consegue definir um padrão com expressões irregulares/ Estudar RegEx-->
+                </p>
+        </fieldset>
+        
+
+    <p>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Limpar">
+    </p>
+    </form>
+
+
+
+</body>
+</html>
