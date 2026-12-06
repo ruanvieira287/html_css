@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formujlario</title>
+</head>
+<body>
+
+    <h1>Exempolo de formulario</h1>
+
+    <form action="cadastro.php" method="post" autocomplete="on">
+
+        <p>
+            <label for="iest">Estado</label>
+            <select name="estado" id="iest">
+
+            <option value="">--Escolha--</option> <!--Pode deixar essa opção de escolha para escolherem em vez de deixar o estado já marcado. O value pode deixar vazio-->
+            <optgroup label="Região Suldeste">
+                <option value="MG">Minas Gerais</option>
+                <option value="RJ">RIO DE JANEIRO</option>
+                <option value="SP" selected>SÃO PAULO</option>
+            </optgroup>
+            <!--selcted: Quando eu quero que o estado ja vem selecionado na opção-->
+
+            <optgroup label="Região Nordeste">
+                <option value="MA">Maranhão</option>
+                <option value="PE">Pernanpuco</option>
+                <option value="RN">Rio Grande Do Norte</option>
+            </optgroup> <!--Separa por grupo: optgroup-->
+        </p>
+            </select>
+
+            <p>
+                <label for="iprof">Professor</label>
+                <input type="text" name="prof" id="iprof" list="lstprof">
+                <datalist id="lstprof">
+                    <option value="DEV">DESENVOLVERDOR</option>
+                    <option value="PRO">PROFESSOR</option>
+                    <option value="ADM">ADMINISTRADOR</option>
+                    <option value="CON">CONTABILISTA</option>
+                </datalist>
+            </p>
+
+            <p>
+                <label for="imens">Mensagem</label> <br>
+                <textarea name="mens" id="imens" cols="30" rows="10"></textarea>
+            </p>
+
+        <p>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Limpar">
+        </p>
+    </form>
+
+    
+</body>
+</html>
