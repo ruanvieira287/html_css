@@ -22,7 +22,7 @@ Tv: Acima de 1200px
         border: 2px solid black;
     }
     main h1{
-        text-shadow: none;
+        text-shadow: none; 
         color: black;
     }
     img#phone{display: none;}
