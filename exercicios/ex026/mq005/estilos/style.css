@@ -1,0 +1,80 @@
+@charset "UTF-8";
+
+/*versão mobile first*/
+
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+
+body, html{
+    background-color: lightgrey;
+}
+
+header{
+    background-color: gray;
+}
+
+header > h1{
+    padding: 10px;
+    text-align: center;
+}
+menu{
+    display: none; /*As opcções não vão aparecer, só quando clicar*/ 
+}
+
+menu > ul {
+    list-style-type: none;
+}
+
+menu > ul > li > a{
+    display: block;
+    padding: 10px; /*vai fazer o espaçamento entre os links */
+    text-decoration: none;
+    text-align: center;
+    background-color: rgb(73, 72, 72);
+    color: white;
+    border-top: 2px solid gray; /* coloca as bordas entres os links */
+    
+}
+
+menu > ul > li > a:hover{
+    background-color: rgb(178, 178, 178); /*quando passar o mouse por cima a cor muda*/
+}
+
+main{
+    
+    width: 90vw;
+    background-color: white;
+    margin: auto; /*centraliza o main no meio*/
+    margin-top: 10px;/*vai dar um espaço entre o menu e o main*/
+    padding: 10px;
+    border-radius: 10px; /*borda nas laterais*/
+
+}
+
+article > h2{
+    padding: 10px;
+}
+
+article > p{
+    text-align: justify;
+    margin-bottom: 20px;
+    text-indent: 20px; /*espaço no inicio de cada paragrafo*/
+}
+
+/*Menu hamburguer*/
+span#burguer{
+background-color: rgb(68, 68, 68);
+color: white;
+display: block;
+text-align: center;
+padding: 10px;
+cursor: pointer; /*vai color o curso de monzinnha*/
+}
+
+span#burguer:hover{
+    background-color: white;
+    color: black;
+}
